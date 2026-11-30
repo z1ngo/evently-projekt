@@ -67,9 +67,9 @@ ul {
 }
 
 
-html {
-    color-scheme: dark light;
-}
+/* html {
+    color-scheme: dark light; Kika på detta om det finns tid över
+} */
 
 /*** Global/base styles ***/
 
@@ -120,6 +120,26 @@ See these for more info:
 https://www.youtube.com/watch?v=c13gpBrnGEw
 https://www.youtube.com/watch?v=cf-J4ffMBfo
 */
+
+.button-dark {
+        border: 0;
+        color: white;
+        background-color: var(--purple-600);
+        border: 0.1rem solid color(var(--purple-600));
+        padding-inline: 0.9rem;
+        height: 1.8lh;
+        border-radius: 4px;
+}
+
+.button-light {
+        border: 0;
+        background-color: white;
+        color: var(--purple-600);
+        border: 0.1rem solid currentColor;
+        padding-inline: 0.9rem;
+        height: 1.8lh;
+        border-radius: 4px;
+}
 .content-grid {
     --padding-inline: calc(var(--spacing) * 6);
     --content-max-width: 75rem;
@@ -153,7 +173,9 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     grid-template-columns: inherit;
 }
 
+/* Samma som .content-grid */
 .content-flex {
+    --padding-inline: calc(var(--spacing) * 6);
     --content-max-width: 75rem;
     display: flex;
 }
@@ -221,17 +243,47 @@ header {
         color: var(--purple-600);
     }
 
-    button {
-        border: 0;
-        color: white;
-        background-color: var(--purple-600);
-        padding-inline: 1rem;
-        padding-block: 0.5rem;
-        border-radius: 4px;
-    }
-
 
 }
 
+.hero-container {
+    width: min(var(--content-max-width), 100%);
+    margin-inline: auto;
+    justify-content: space-between;
+    flex: 0 0 auto;
 
+    .container-left {
+        /* grid-column: [content-start] / [content-end]; */
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container-right {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+        
+
+        #img1 {
+            grid-column: 1/2;
+            grid-row: 1/3;
+        }
+
+        #img2 {
+            grid-column: 2/3;
+            grid-row: 1/2;
+
+        }#img3 {
+            grid-column: 2/3;
+            grid-row: 2/3;
+        }
+
+        img {
+            max-width: 100%;
+            object-fit: cover;
+
+        }
+    }
+}
 
