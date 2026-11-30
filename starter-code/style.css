@@ -93,6 +93,9 @@ p {
     text-wrap: pretty;
 }
 
+svg {
+    color: white;
+}
 
 
 /* Custom premium scrollbar */
