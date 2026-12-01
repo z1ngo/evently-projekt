@@ -378,3 +378,24 @@ header {
 
     
 }
+
+.event-cards-container {
+    grid-row: [content-start] [content-end];
+}
+
+.event-cards-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1rem;
+    h2 {
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+
+    a {
+        color: var(--purple-600);
+        font-weight: 600;
+    }
+}
+
