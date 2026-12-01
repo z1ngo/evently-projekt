@@ -380,7 +380,8 @@ header {
 }
 
 .event-cards-container {
-    grid-row: [content-start] [content-end];
+    grid-column: [content-start] [content-end];
+    display: grid
 }
 
 .event-cards-header {
@@ -399,3 +400,29 @@ header {
     }
 }
 
+.event-cards {
+    
+    --gap: calc(var(--spacing) * 4);
+    gap: var(--gap);
+
+    display: grid;
+    grid-template-columns: [content-start] repeat(
+        auto-fit,
+        minmax(max(250px, calc((100% - calc(2 * var(--gap))) / 3)), 1fr) 
+        ) [content-end];
+    
+    
+    
+}
+
+.event-card {
+        border: 10px solid red;
+        border-radius: 10%;
+        overflow: clip;
+
+        img {
+            object-fit: cover;
+            max-width: 100%;
+            
+        }
+}
