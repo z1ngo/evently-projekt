@@ -324,3 +324,56 @@ header {
     }
 }
 
+.center-search {
+    background-color: var(--purple-200);
+}
+
+.form-container {
+    margin-block-start: 2rem;
+    grid-column: [content-start] [content-end];
+    gap: calc(var(--spacing) * 4);
+    
+    
+    h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+    
+}
+
+.search-inputs {
+    padding-block: 2rem;
+    
+    * {
+        gap: 1rem;
+        flex: 1 1 200px;
+        flex-wrap: wrap;
+        
+
+
+    }
+    form {
+        display: flex;
+        align-items: flex-end;
+        
+
+        & label {
+            display: block;
+        }
+        
+    }
+
+    input,
+    select {
+            padding: 0.4rem;
+            width: 100%;
+            background-color: white;
+        }
+    
+    button {
+        flex: 1 0 auto
+    }
+  
+
+    
+}
