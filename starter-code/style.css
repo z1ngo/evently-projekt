@@ -173,7 +173,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     grid-template-columns: inherit;
 }
 
-/* Samma som .content-grid */
+/* Samma värden som .content-grid */
 .content-flex {
     --padding-inline: calc(var(--spacing) * 6);
     --content-max-width: 75rem;
@@ -300,6 +300,7 @@ header {
         display: grid;
         grid-template-columns: 1.5fr 1fr;
         grid-template-rows: 1fr 1fr;
+        align-items: center;
         
 
         #img1 {
