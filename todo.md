@@ -10,3 +10,9 @@ Maxhöjd på hero, responsiv wrapping
 
 Styling
 
+## cards
+hjärt-svg:n
+storlek/marginaler
+
+## bottom-banner
+svg skärs av

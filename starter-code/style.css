@@ -456,7 +456,7 @@ header {
 
 .event-card {
         /* border: 10px solid red; */
-        border-radius: 20px;
+        border-radius: 10px;
         overflow: clip;
         display: grid;
         place-items: center;
@@ -469,6 +469,7 @@ header {
 
         img {
             object-fit: cover;
+            aspect-ratio: 1/1;
             height: 100%;
             width: 100%;
             grid-row: 1/3;
@@ -489,13 +490,14 @@ header {
         
             justify-content: space-between;
             align-items: center;
-            gap: 1rem;
+            /* gap: calc(var(--spacing) * 1); */
+            
 
             
             
             >* {
                 margin-inline: 1rem;
-                padding-block:1rem;
+                padding-block: 0.5rem;
             }
 
             [class^="tag"] {
@@ -528,4 +530,48 @@ header {
 
             
         }
+}
+
+.bottom-banner {
+    background-color: var(--emerald-100);
+    margin-block-start: calc(var(--spacing) * 8);
+}
+
+.banner-container {
+    margin-inline: 1rem;
+    padding-block: calc(var(--spacing) * 12);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: calc(var(--spacing) * 12);
+
+}
+
+.banner-item {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: 1fr 2fr;
+
+    svg {
+        grid-column: 1/2;
+        margin: 1rem;
+        height: auto;
+        width: 100%;
+        max-width: 4rem;
+        border:1rem solid transparent;
+        border-radius: 100%;
+        color: black;
+        background-color: oklch( from var(--emerald-800) l c h / 0.25) ;
+    }
+
+    .banner-item-text {
+        grid-column: 2/3;
+        
+
+        h1 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-block: 1rem;
+        }
+    }
 }
