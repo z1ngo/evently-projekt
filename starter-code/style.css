@@ -495,6 +495,8 @@ header {
         
 
         & label {
+            margin-block-end: 1rem;
+            font-weight: 600;
             display: block;
         }
         
@@ -505,6 +507,7 @@ header {
             padding: 0.4rem;
             width: 100%;
             background-color: white;
+            border-radius: 0.5rem;
         }
     
     button {
