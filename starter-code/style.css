@@ -516,7 +516,7 @@ header {
 }
 
 .event-cards-container {
-    grid-column: [content-start] / [content-end];
+    grid-column: content-start / content-end;
     display: grid
 }
 
@@ -542,12 +542,19 @@ header {
     gap: var(--gap);
 
     display: grid;
-    grid-template-columns: [content-start] repeat(
+    /* grid-template-columns: [content-start] repeat(
         auto-fit,
         minmax(
         max(380px, calc((100% - calc(2 * var(--gap))) / 3))
         , 1fr) 
-        ) [content-end];
+        ) [content-end]; */
+
+        grid-template-columns: repeat(
+        auto-fit,
+        minmax(
+        max(380px, calc((100% - calc(2 * var(--gap))) / 3))
+        , 1fr) 
+        ) ;
     
     
      >:hover {
