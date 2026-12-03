@@ -1,6 +1,8 @@
+# Allmänt
+
+Licensen
+
 ## Header
-Hamburgermeny
-Fixa bredd mha grid
 
 ## Hero
 
@@ -8,11 +10,13 @@ Maxhöjd på hero, responsiv wrapping
 
 ## Sök
 
-Styling
+Styling på labels
 
 ## cards
+
 hjärt-svg:n
 storlek/marginaler
 
 ## bottom-banner
+
 svg skärs av
