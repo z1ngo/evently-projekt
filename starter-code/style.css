@@ -727,19 +727,16 @@ footer {
 }
 
 .social-icons {
-  padding-block-start: 1rem;
-  display: flex;
-  gap: 2rem;
+    padding-block-start:1rem;
+
 }
 
 .icon {
-  /*   display: inline-flex;
- */
-  display: flex;
-  background-color: transparent;
-  border: 1px solid var(--gray-100);
-  border-radius: 100vw;
-  padding: 0.5rem;
+    display: inline-flex;
+    max-width: 2rem;
+    background-color: transparent;
+    border: 1px solid var(--gray-100);
+    border-radius: 50%;
 
     svg {
         width: 100%;
