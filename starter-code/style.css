@@ -314,7 +314,16 @@ header {
         flex-direction: column;
         padding-inline-end: 1rem;
         
-        
+        .hero-buttons {
+            gap: 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            
+
+            >* {
+                margin-block: 0;
+            }
+        }
         
         & * {
             
