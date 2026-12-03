@@ -713,41 +713,39 @@ footer {
 
 
 .bottom-logo {
-    display: inline-flex;
-    align-items: center;
-    
-    
+  display: inline-flex;
+  align-items: center;
 
-    h1 {
-            margin-inline-start: 0.5rem;
-            font-size: 1.2rem;
-            font-weight: 600;
-            
-        }    
+  h1 {
+    margin-inline-start: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
 }
 
 .social-icons {
-    padding-block-start:1rem;
-
+  padding-block-start: 1rem;
+  display: flex;
+  gap: 2rem;
 }
 
 .icon {
-    display: inline-flex;
-    max-width: 2rem;
-    background-color: transparent;
-    border: 1px solid var(--gray-100);
-    border-radius: 50%;
+  /*   display: inline-flex;
+ */
+  display: flex;
+  background-color: transparent;
+  border: 1px solid var(--gray-100);
+  border-radius: 100vw;
+  padding: 0.5rem;
 
-    svg {
-        width: 100%;
-        
-        
-    }
+  svg {
+    color: currentColor;
+  }
 }
 .bottom-links,
 .bottom-info {
-    line-height: 1.5;
-    h3 {
-        font-weight: 500;
-    }
+  line-height: 1.5;
+  h3 {
+    font-weight: 500;
+  }
 }
