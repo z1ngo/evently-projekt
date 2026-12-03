@@ -582,6 +582,7 @@ footer {
 .social-icons {
   padding-block-start: 1rem;
   display: flex;
+  gap: 2rem;
 }
 
 .icon {
@@ -591,6 +592,7 @@ footer {
   background-color: transparent;
   border: 1px solid var(--gray-100);
   border-radius: 100vw;
+  padding: 0.5rem;
 
   svg {
     color: currentColor;
