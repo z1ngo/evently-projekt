@@ -180,6 +180,42 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     display: flex;
 }
 
+.tag-purple,
+.tag-green,
+.tag-orange,
+.tag-pink,
+.tag-blue {
+        font-weight: 600;
+        padding: 0.3rem;
+        width: max-content;
+        font-size: 1rem;
+        margin: 0;
+    } 
+
+.tag-purple {
+    color: var(--purple-800);
+    background-color: var(--purple-200);
+}
+
+.tag-green {
+    color:var(--emerald-800);
+    background-color: var(--emerald-100);
+}
+
+.tag-orange {
+    color: var(--orange-800);
+    background-color: var(--orange-100);
+}
+
+.tag-pink {
+    color:var(--pink-800);
+    background-color: var(--pink-100);
+}
+
+.tag-blue {
+    color:var(--blue-800);
+    background-color: var(--blue-100);
+}
 
 
 /* Screen-reader utility (Visually Hidden) */
@@ -197,6 +233,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 header {
     
+    grid-row: [content-start] [content-end];
     background-color: white;
     justify-content: space-between;
     align-items: center;
@@ -204,6 +241,8 @@ header {
     margin-inline: auto;
     width: min(var(--content-max-width), 100%);
     font-size: calc(13/16)rem;
+
+    
 
 
     .logo {
@@ -243,45 +282,21 @@ header {
         color: var(--purple-600);
     }
 
-
+    
 }
+.hamburger-icon {
+        display: none;
+    }
 
-.tag-purple,
-.tag-green,
-.tag-orange,
-.tag-pink,
-.tag-blue {
-        font-weight: 600;
-        padding: 0.3rem;
-        width: max-content;
-        font-size: 1rem;
-        margin: 0;
-    } 
+@media (orientation: portrait) or (width <=800px) {
+    
+    .navigation,
+    .create-account {display: none;}
 
-.tag-purple {
-    color: var(--purple-800);
-    background-color: var(--purple-200);
-}
+    .hamburger-icon {display: block;}
 
-.tag-green {
-    color:var(--emerald-800);
-    background-color: var(--emerald-100);
-}
+    }
 
-.tag-orange {
-    color: var(--orange-800);
-    background-color: var(--orange-100);
-}
-
-.tag-pink {
-    color:var(--pink-800);
-    background-color: var(--pink-100);
-}
-
-.tag-blue {
-    color:var(--blue-800);
-    background-color: var(--blue-100);
-}
 
 .hero-container {
     /* width: min(var(--content-max-width), 100%); */
