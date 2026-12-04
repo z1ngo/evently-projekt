@@ -760,7 +760,7 @@ footer {
   display: inline-flex;
   align-items: center;
 
-  h1 {
+  h2 {
     margin-inline-start: 0.5rem;
     font-size: 1.2rem;
     font-weight: 600;
