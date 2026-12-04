@@ -695,6 +695,13 @@ header {
     
     gap: calc(var(--spacing) * 12);
 
+    @media (aspect-ratio < 9/16) and (orientation: portrait) {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+
 }
 
 .banner-item {
